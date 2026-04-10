@@ -1,0 +1,9 @@
+{
+  "name": "test-git-subdir",
+  "version": "1.0.0",
+  "description": "Minimal plugin in a dedicated repo for Claude Code git-subdir marketplace tests",
+  "author": {
+    "name": "jaysunmah",
+    "email": "test@example.com"
+  }
+}
